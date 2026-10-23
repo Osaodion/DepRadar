@@ -23,6 +23,8 @@ import time
 import urllib.request
 from pathlib import Path
 
+import utils.transport
+import utils.session
 TOP_N = 1000
 DATA_DIR = Path(__file__).resolve().parent.parent / "data" / "popular-packages"
 USER_AGENT = "DepRadar dataset updater (https://github.com/DepRadarOrg/DepRadar)"
